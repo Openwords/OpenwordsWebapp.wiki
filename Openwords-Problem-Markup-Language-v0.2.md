@@ -10,7 +10,7 @@ A Problem Item is considered as a pure UTF-8 (we may support more advanced UTF v
 However, if you write "[]", this means something special in our syntax, which is a "blank" for filling in an Answer item, this is our core concept of this format to be able to make complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
 # Problem Lines
-# Problem Answers and Marplots
+# Answer Items and Marplot Items
 # Problem Hidden Syntax
 # Examples
 # Item Attachments
