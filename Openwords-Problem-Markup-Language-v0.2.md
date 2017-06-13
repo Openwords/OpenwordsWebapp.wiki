@@ -5,7 +5,9 @@ OWML is a straight-forward and simple but also extensive markup language for spe
 Each "problem" is consisted of 4 parts, Problem Type, Problem Lines, Problem Answers and Problem Marplots. The first two parts are compulsory in order to be able to define a problem, the last two parts are optional depending on what kind of problems you want to make. Problem Type is currently just two letters for the purpose of identification, the other parts are all consisted of "Items", the only and atomic unit of building a problem.
 
 # Problem Items
-A Problem Item is considered as a pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets [ ], everything inside the brackets is treated as raw text, what you write is what you get to see. For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write "[a]" you will see an "a". However, if you write "[]", this means something special in our syntax, which is a "blank" for filling in an Answer item, this is our core concept of this format to be able to make complex, versatile and interactive language problems (you'll see some examples to get the idea).
+A Problem Item is considered as a pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets [ ], everything inside the brackets is treated as raw text, what you write is what you get to see. For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write "[a]" you will see an "a".
+
+However, if you write "[]", this means something special in our syntax, which is a "blank" for filling in an Answer item, this is our core concept of this format to be able to make complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
 # Problem Lines
 
