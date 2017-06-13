@@ -12,6 +12,7 @@ However, if you write "[]", this means something special in our syntax, which is
 # Problem Lines
 # Answer Items and Marplot Items
 # Problem Hidden Syntax
+# How This Thing Works?
 # Examples
 # Item Attachments
 
