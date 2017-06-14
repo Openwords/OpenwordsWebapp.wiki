@@ -7,9 +7,10 @@ Each "problem" is consisted of 4 parts, Problem Type, Problem Lines, Problem Ans
 # Problem Items
 A Problem Item is considered as a pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets [ ], everything inside the brackets is treated as raw text, what you write is what you get to see. For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write a "[a]" you will see an "a", if you write a "[好]" you will see a "好", if you write a "[مرحبا]" you will see a "مرحبا".
 
-However, if you write "[]", this means something special in our syntax, which is a "blank" for filling in an Answer item, this is our core concept of this format to be able to make complex, versatile and interactive language problems (you'll see some examples to get the idea).
+However, if you write "[]", which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, which is a "blank" for filling in an Answer item, this is our core concept of this format to be able to make complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
 # Problem Lines
+One belief of our philosophy is that, this format should be only for conserving language problem "data", only the problem logics, but nothing about the user interface. So that any problem designer are free of concerning about the appearances of his problems on any potential devices (including the real paper!), and...
 # Answer Items and Marplot Items
 # Our Implicit Syntax
 # How This Thing Works?
