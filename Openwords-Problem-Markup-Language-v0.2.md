@@ -15,6 +15,7 @@ One belief of our philosophy is that, this format should be only for conserving 
 The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a line. If somewhere in a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
 
 `*[Hello, ]`
+
 `[how are you?]`
 
 The second part will not be considered as valid, the correct format should be `*[Hello, ][how are you?]`
