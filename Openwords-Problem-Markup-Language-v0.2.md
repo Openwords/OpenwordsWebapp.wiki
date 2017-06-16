@@ -13,8 +13,11 @@ However, **if you write "[]"**, which is a pair of brackets with nothing in it (
 One belief of our philosophy is that, this format should be only for conserving language problem "data", only the information and logics, but nothing about the user interface. So that any problem designer are free of concerning about the appearances of his problems on any potential devices (including the real paper!), and developers can represent the language data in any way they want, we are not "monopolize" the way that people understand knowledge, especially for this kind of language knowledge, it is a part of human nature.
 
 The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a line. If somewhere in a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
-`*[Hello, ]
-[how are you?] `
+
+`*[Hello, ]`
+`[how are you?]`
+
+The second part will not be considered as valid, the correct format should be `*[Hello, ][how are you?]`
 
 # Answer Items and Marplot Items
 # Our Implicit Syntax
