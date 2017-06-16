@@ -18,7 +18,8 @@ The major body of a problem is the problem lines, each line starts with a "*" sy
 
 `[how are you?]`
 
-The second part will not be considered as valid, the correct format should be `*[Hello, ][how are you?]`
+The second part will not be considered as valid, the correct format should be
+`*[Hello, ][how are you?]`
 
 # Answer Items and Marplot Items
 # Our Implicit Syntax
