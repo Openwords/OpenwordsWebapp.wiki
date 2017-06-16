@@ -19,7 +19,12 @@ The major body of a problem is the problem lines, each line starts with a "*" sy
 `[how are you?]`
 
 The second part will not be considered as valid, the correct format should be
+
 `*[Hello, ][how are you?]`
+
+You can have any number of lines within one problem as you wish, and any number of items within one line as you wish, only human capability is the limit, but please consider that **one problem** is the entire information that a learner should see during study at a time.
+
+You may notice that...
 
 # Answer Items and Marplot Items
 # Our Implicit Syntax
