@@ -1,19 +1,19 @@
 # Introduction
-OWML is a straight-forward and simple but also extensive markup language for specifying language-learning problems that are developed by Openwords. It follows the simplicity from Markdown language and the elegancy from Python, everything should be human-readable, human-editable, looking beautiful and requiring minimal syntax keywords/characters.
+OWML is a straight-forward and simple but also extensive markup language for specifying language-learning problems that are developed by Openwords. It follows the simplicity of Markdown language and the elegance of Python, everything should be human-readable, human-editable, looking beautiful and requiring minimal syntax keywords/characters.
 
 # Problem Structure
-Each "problem" is consisted of 4 parts, Problem Type, Problem Lines, Problem Answers and Problem Marplots. The first two parts are compulsory in order to be able to define a problem, the last two parts are optional depending on what kind of problems you want to make. Problem Type is currently just two letters for the purpose of identification, the other parts are all consisted of "**Items**", the only and atomic unit of building a problem.
+Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers and Problem Marplots (incorrect answers). The first two parts are compulsory in order to be able to define a problem, the last two parts are optional depending on what kind of problems you want to make. Problem Type is currently just two letters for the purpose of identification, the other parts all consist entirely of "**Items**", the atomic unit of building a problem.
 
 # Problem Items
-A Problem Item is considered as a pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets **[ ]**, everything inside the brackets is treated as **raw text**, what you write is what you get to see. For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write a "[a]" you will see an "a", if you write a "[好]" you will see a "好", if you write a "[مرحبا]" you will see a "مرحبا".
+A Problem Item is considered as pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets **[ ]**, everything inside the brackets is treated as **raw text**, what you write is what you see in the problem. For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write a "[a]" you will see an "a", if you write a "[好]" you will see a "好", if you write a "[مرحبا]" you will see a "مرحبا".
 
 ### Blank Item
-However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, which is a "blank" for filling in an Answer item, this is our core concept of this format to be able to make complex, versatile and interactive language problems (you'll see some examples to get the idea).
+However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, specifically a "blank" for filling in an Answer item. This is one core concept of this format enabling complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
 # Problem Lines
-One belief of our philosophy is that, this format should be only for conserving language problem "data", only the information and logics, but nothing about the user interface. So that any problem designer are free of concerning about the appearances of his problems on any potential devices (including the real paper!), and developers can represent the language data in any way they want, we are not "monopolize" the way that people understand knowledge, especially for this kind of language knowledge, it is a part of human nature.
+One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, it is a part of human nature.
 
-The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a line. If somewhere in a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
+The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a problem line. Problem lines then consist of one or more items bracketed by square brackets **[ ]**. If a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
 
 `*[Hello, ]`
 
@@ -23,7 +23,7 @@ The second part will not be considered as valid, the correct format should be
 
 `*[Hello, ][how are you?]`
 
-You can have any number of lines within one problem as you wish, and any number of items within one line as you wish, only human capability is the limit, but please consider that **one problem** is the entire information that a learner should see during study at a time.
+You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that **one problem** consists of all information that a learner should see during one instance of study.
 
 You may notice that...
 
