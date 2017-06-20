@@ -25,7 +25,15 @@ The second part will not be considered as valid, the correct format should be
 
 You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that **one problem** consists of all information that a learner should see during one instance of study.
 
-You may notice that...
+You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language write systems require space between words, you need to carefully design the spaces within your items, otherwise no spaces between word will be displayed in the interface outcome of our implementation. We strongly keep this as one of the core foundations of this format, because the purpose of this format is to accommodate all languages in this planet and in our history if possible, also we want it to be potentially extensive for other purposes as well (such as Natural Language Processing). Although our belief is to manually design spaces between words, but anyone can feel free to make their own implementations (programs/software) of how to display the words and spaces according to specific languages, as we said before this format is not for monopolizing how people think, but only capturing the minimal essences of human languages. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word betweenness can behave differently.
+
+However, the details of problem items depend on what the problem designer is trying to do. One informational problem line can be very simple, such as:
+
+`*[Hello, how are you?]`
+
+but in other cases, a problem designer may want some words to be blanks or some words need to attach other information (we will explain this in Item Attachments section), so a fairly itemized line should look like this:
+
+`*[Hello][,][ ][how][ ][are][ ][you][?]`
 
 # Answer Items and Marplot Items
 # Our Implicit Syntax
