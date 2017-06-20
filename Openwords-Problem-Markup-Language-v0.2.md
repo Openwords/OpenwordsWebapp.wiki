@@ -39,8 +39,8 @@ but in other cases, a problem designer may want some words to be blanks or some 
 # Answer Items and Marplot Items
 # Our Implicit Syntax
 # How This Thing Works?
-# Examples
 # Item Attachments
+# Examples
 # Syntax Glossary
 `=`
 `*`
