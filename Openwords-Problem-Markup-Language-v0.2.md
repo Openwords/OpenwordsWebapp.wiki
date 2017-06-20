@@ -47,27 +47,41 @@ In this section we provide several examples of the OWML together with a GUI repr
 Example 1. Simple sentence construction problem.
 
 `=ss`
+
 `*[I am a cat.]`
+
 `*[][][][]`
+
 `#[我]`
+
 `#[是]`
+
 `#[一只]`
+
 `#[猫。]`
+
 `%[你][不是][狗。][一支]`
 
 Example 2. Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
  
 `=ss`
+
 `*[I am a cat.]`
+
 `*[]t`
+
 `#[我是一只猫。][我是一只猫]`
+
 `%`
 
 Example 3. A fill in the blank problem designed to teach conjugation. Similar problems can be developed to teach/test other aspects of language morphology.
 
 `=fb`
+
 `*[Je ][][ pour aller au travail.]`
+
 `#[marche]`
+
 `%[marché][marchent][marchais]`
 
 
