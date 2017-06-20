@@ -10,6 +10,16 @@ A Problem Item is considered as pure UTF-8 (we may support more advanced UTF ver
 ### Blank Item
 However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, specifically a "blank" for filling in an Answer item. This is one core concept of this format enabling complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
+###An illustration of general structure.
+```=fb //Two forward slashes represent a comment. This first line is the problem type.
+
+*[A problem line with a blank item][]
+
+#[An answer line] //Answer lines are optional.
+
+%[A marplot line][with two items] //Marplot lines are optional.
+```
+
 # Problem Lines
 One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, it is a part of human nature.
 
