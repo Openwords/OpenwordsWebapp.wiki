@@ -46,21 +46,15 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 Example 1. Simple sentence construction problem.
 
-`=ss`
-
-`*[I am a cat.]`
-
-`*[][][][]`
-
-`#[我]`
-
-`#[是]`
-
-`#[一只]`
-
-`#[猫。]`
-
-`%[你][不是][狗。][一支]`
+```=ss
+*[I am a cat.]
+*[][][][]
+#[我]
+#[是]
+#[一只]
+#[猫。]
+%[你][不是][狗。][一支]
+```
 
 Example 2. Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
  
