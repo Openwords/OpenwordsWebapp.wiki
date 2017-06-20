@@ -40,5 +40,11 @@ but in other cases, a problem designer may want some words to be blanks or some 
 # How This Thing Works?
 # Examples
 # Item Attachments
+# Syntax Glossary
+`=`
+`*`
+`#`
+`%`
+`[]`
+`()`
 # Future Work
-
