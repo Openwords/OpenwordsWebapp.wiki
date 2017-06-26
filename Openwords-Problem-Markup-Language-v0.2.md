@@ -64,7 +64,8 @@ In this section we provide several examples of the OWML together with a GUI repr
 %[你][不是][狗。][一支]
 ```
 
-Example 1. Simple sentence construction problem.
+**Example 1.** Simple sentence construction problem.
+
 
 
 <img src="http://www.openwords.com/img/screenshots/Slide22.png" alt="Drawing" width="250"/>
@@ -76,7 +77,8 @@ Example 1. Simple sentence construction problem.
 %
 ```
 
-Example 2. Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
+**Example 2.** Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
+
 
 
 <img src="http://www.openwords.com/img/screenshots/Slide25.png" alt="Drawing" width="250"/>
@@ -87,9 +89,19 @@ Example 2. Simple sentence construction problem, requiring learner to type in co
 %[marché][marchent][marchais]
 ```
 
-Example 3. A fill in the blank problem designed to teach conjugation. Similar problems can be developed to teach/test other aspects of language morphology.
+**Example 3.** A fill in the blank problem designed to teach conjugation. Similar problems can be developed to teach/test other aspects of language morphology.
 
-The following examples will include attachments....
+
+
+<img src="http://www.openwords.com/img/screenshots/Slide23.png" alt="Drawing" width="250"/>
+
+```=sr
+*[māo][](sound-out::URL)(image-out::URL)
+*[猫]
+*[cat]
+```
+
+**Example 4.** This example is simply a vocabulary review problem. Notice the audio image/button. This image is connected to an audio file. There is an URL for both the image file and the audio file.
 
 
 # Syntax Glossary
