@@ -54,8 +54,6 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 <img src="http://www.openwords.com/img/screenshots/Slide01.png" alt="Drawing" width="250"/>
 
-Example 1. Simple sentence construction problem.
-
 ```=ss
 *[I am a cat.]
 *[][][][]
@@ -66,7 +64,10 @@ Example 1. Simple sentence construction problem.
 %[你][不是][狗。][一支]
 ```
 
-Example 2. Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
+Example 1. Simple sentence construction problem.
+
+
+<img src="http://www.openwords.com/img/screenshots/Slide22.png" alt="Drawing" width="250"/>
  
 ```=ss
 *[I am a cat.]
@@ -75,13 +76,18 @@ Example 2. Simple sentence construction problem, requiring learner to type in co
 %
 ```
 
-Example 3. A fill in the blank problem designed to teach conjugation. Similar problems can be developed to teach/test other aspects of language morphology.
+Example 2. Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
+
+
+<img src="http://www.openwords.com/img/screenshots/Slide25.png" alt="Drawing" width="250"/>
 
 ```=fb
 *[Je ][][ pour aller au travail.]
 #[marche]
 %[marché][marchent][marchais]
 ```
+
+Example 3. A fill in the blank problem designed to teach conjugation. Similar problems can be developed to teach/test other aspects of language morphology.
 
 The following examples will include attachments....
 
