@@ -54,7 +54,8 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 <img src="http://www.openwords.com/img/screenshots/Slide01.png" alt="Drawing" width="250"/>
 
-```=ss
+```
+=ss
 *[I am a cat.]
 *[][][][]
 #[我]
@@ -70,7 +71,8 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 <img src="http://www.openwords.com/img/screenshots/Slide22.png" alt="Drawing" width="250"/>
  
-```=ss
+```
+=ss
 *[I am a cat.]
 *[]t
 #[我是一只猫。][我是一只猫]
@@ -83,7 +85,8 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 <img src="http://www.openwords.com/img/screenshots/Slide25.png" alt="Drawing" width="250"/>
 
-```=fb
+```
+=fb
 *[Je ][][ pour aller au travail.]
 #[marche]
 %[marché][marchent][marchais]
@@ -95,7 +98,8 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 <img src="http://www.openwords.com/img/screenshots/Slide23.png" alt="Drawing" width="250"/>
 
-```=sr
+```
+=sr
 *[māo][](sound-out::URL)(image-out::URL)
 *[猫]
 *[cat]
