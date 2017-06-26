@@ -52,7 +52,8 @@ but in other cases, a problem designer may want some words to be blanks or some 
 
 In this section we provide several examples of the OWML together with a GUI representation of the problem.
 
-![Image did not load](http://www.openwords.com/img/screenshots/Slide01.png)
+<img src="http://www.openwords.com/img/screenshots/Slide01.png" alt="Drawing" width="250"/>
+
 Example 1. Simple sentence construction problem.
 
 ```=ss
