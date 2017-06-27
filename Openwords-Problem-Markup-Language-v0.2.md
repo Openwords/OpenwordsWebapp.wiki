@@ -53,6 +53,14 @@ Answer lines always come after the Problem lines, and starts with a "#" symbol, 
 For example, suppose we have defined 3 blanks in the problem lines (no matter how many lines you have), we then need to define 3 answer lines in order to provide correct answers to all 3 blanks in linear order, so the 1st answer line is for the 1st blank item, the 2nd answer line is for the 2nd blank item, and so on. Please note that if you do not provide correct answer/s to a blank item, the user will never be able finish the problem, because how can you answer a question without saying anything (maybe you can...😓)! And another implicit syntax is that for each answer line you can define any number of items you want, and that means a blank can have multiple correct answers! Which makes sense, right?!
 
 # Marplot Items
+Marplot lines always come after the Answer lines, and start with a "%" symbol. Marplot lines, like Answer lines and Problem lines consist mainly of items.
+
+Marplot is not a common English word, so it is worthwhile to provide a definition. A Marplot is a meddlesome person who interferes in the plans of others. In our code individual Marplot line items or marplots essentially function as incorrect answers.
+[Wiktionary](https://en.wiktionary.org/wiki/marplot)
+[The Free Dictionary](http://www.thefreedictionary.com/marplot)
+
+A problem designer may design a problem without any marplots, with one marplot, or with two or more marplots. The marplots will appear intermingled with correct answers in the user interface as options for problem blanks. See **Example 1.** below. A problem designer will generally find that there is no need for more than one Marplot lines because you can place 0-n marplots items in one Marplot line.
+
 # Our Implicit Syntax
 # How This Thing Works?
 # Item Attachments
