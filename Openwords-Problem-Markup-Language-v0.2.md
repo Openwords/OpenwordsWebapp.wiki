@@ -66,8 +66,48 @@ A problem designer may design a problem without any marplots, with one marplot, 
 # Our Implicit Syntax
 # How This Thing Works?
 # Item Attachments
-# Examples
+Item attachments can refer to external resources like audio, image, or video files. Item attachments can also modify the behavior of the item to which they attach. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items or blank items with the following general structure.
 
+`*[item text](attachment)`
+Or
+`*[](attachment)`
+Or
+`*[](attachment)(attachment)`
+
+
+### External resource attachments
+
+Item attachments may refer to external resources like audio, image, or video. An attachment of this kind currently takes two parameters, 1) the external resource type (e.g. audio, image, video), 2) the URL to the external resource. A third parameter is available to be specified in future versions of OWML. Each parameter is separated by double colons with the following general structure. In all examples below "URL" would be replaced with the precise URL to the resource.
+
+`*[theAudioText](sound-out::URL)`
+
+An audio attachment can be attached to a raw text problem item as in the example above. In the above example within the webapp interface, a learner tapping the text would hear the attached audio. Additionally, an audio attachment and image attachment can be connected to each other through a blank item serving as a placeholder. In the problem below, in the webapp user interface, a learner tapping the image would hear the audio.
+
+`*[](sound-out::URL)(image-out::URL)`
+
+Or an image may be connected to a placeholder blank item. This syntax would simply display the image.
+
+`*[](image-out::URL)`
+
+### Item modifying attachments
+
+Item attachments may also modify the behavior of items. For example the "(type-in)" attachment on answer items compels a learner to recall and type an answer rather than recognize an answer from an assortment of possible answers. This attachment only makes sense in the context of an answer item. A problem designer would not place a "(type-in)" attachment on a marplot item. Indeed, a problem where all blanks have type-in answers would not require a Marplot line at all.
+
+```
+=fb
+*[This problem line][][has one blank]
+#[answertext](type-in)
+```
+```
+=fb
+*[Je march][][ pour aller au travail.]
+#[e](type-in)
+```
+
+ [Example 2](https://github.com/Openwords/OpenwordsWebapp/wiki/Openwords-Problem-Markup-Language-v0.2#example-2) in the example section below illustrates a typing problem. Notice that there are multiple correct answers.
+
+
+# Examples
 In this section we provide several examples of the OWML together with a GUI representation of the problem.
 
 ***
