@@ -171,4 +171,15 @@ This is a simply audio review problem. In this example, no text is displayed. In
 `[]`
 
 `()`
+
+`sound-in`
+
+`sound-out`
+
+`image-in`
+
+`image-out`
+
+`type-in`
+
 # Future Work
