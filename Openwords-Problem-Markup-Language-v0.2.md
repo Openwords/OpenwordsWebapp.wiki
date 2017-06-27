@@ -82,8 +82,8 @@ In this section we provide several examples of the OWML together with a GUI repr
 ```
 =ss
 *[I am a cat.]
-*[](type-in)
-#[我是一只猫。][我是一只猫]
+*[]
+#[我是一只猫。](type-in)[我是一只猫](type-in)
 ```
 
 **Example 2.** Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
