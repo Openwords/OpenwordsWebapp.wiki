@@ -19,7 +19,7 @@ However, **if you write "[]"**, which is a pair of brackets with nothing in it (
 ```
 
 # Problem Lines
-One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, it is a part of human nature.
+One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
 
 The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a problem line. Problem lines then consist of one or more items bracketed by square brackets **[ ]**. If a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
 
@@ -44,7 +44,13 @@ but in other cases, a problem designer may want some words to be blanks or some 
 
 `*[Hello][,][ ][how][ ][are][ ][you][?]`
 
-# Answer Items and Marplot Items
+# Answer Items
+Answer lines always come after the Problem lines, and starts with a "#" symbol, the rest are just items which is similar to a problem line. However, here is a very important and implicit syntax:
+> Each Answer Line in his linear order is matched to the Blank items appeared in linear order defined in the Problem lines.
+
+For example, suppose we have defined 3 blanks in the problem lines (no matter how many lines you have), we then need to define 3 answer lines in order to provide correct answers to all 3 blanks in linear order, so the 1st answer line is for the 1st blank item, the 2nd answer line is for the 2nd blank item, and so on. Please note that if you do not provide correct answer/s to a blank item, the user will never be able finish the problem, because how can you resolve a problem without an answer! And another implicit syntax is that for each answer line you can define any number of items you want, and that means a blank can have multiple correct answers! Which makes sense, right?!
+
+# Marplot Items
 # Our Implicit Syntax
 # How This Thing Works?
 # Item Attachments
@@ -110,9 +116,14 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 # Syntax Glossary
 `=`
+
 `*`
+
 `#`
+
 `%`
+
 `[]`
+
 `()`
 # Future Work
