@@ -10,6 +10,8 @@ A Problem Item is considered as pure UTF-8 (we may support more advanced UTF ver
 ### Blank Item
 However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, specifically a "blank" for filling in an Answer item. This is one core concept of this format enabling complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
+The blank item, "[]", is also used in one additional context, namely as a placeholder for resource attachments (audio, image, video). We will discuss attachments in later sections.
+
 ### Structure Example
 ```
 =fb //Two forward slashes represent a comment. This first line is the problem type.
