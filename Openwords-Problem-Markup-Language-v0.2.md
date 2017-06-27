@@ -70,6 +70,10 @@ A problem designer may design a problem without any marplots, with one marplot, 
 
 In this section we provide several examples of the OWML together with a GUI representation of the problem.
 
+***
+
+**Example 1.** Simple sentence construction problem.
+
 <img src="http://www.openwords.com/img/screenshots/Slide01.png" alt="Drawing" width="250"/>
 
 ```
@@ -83,9 +87,10 @@ In this section we provide several examples of the OWML together with a GUI repr
 %[你][不是][狗。][一支]
 ```
 
-**Example 1.** Simple sentence construction problem.
 
+***
 
+**Example 2.** Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
 
 <img src="http://www.openwords.com/img/screenshots/Slide22.png" alt="Drawing" width="250"/>
  
@@ -96,9 +101,10 @@ In this section we provide several examples of the OWML together with a GUI repr
 #[我是一只猫。](type-in)[我是一只猫](type-in)
 ```
 
-**Example 2.** Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
 
+***
 
+**Example 3.** A fill in the blank problem designed to teach conjugation. Similar problems can be developed to teach/test other aspects of language morphology.
 
 <img src="http://www.openwords.com/img/screenshots/Slide25.png" alt="Drawing" width="250"/>
 
@@ -109,20 +115,42 @@ In this section we provide several examples of the OWML together with a GUI repr
 %[marché][marchent][marchais]
 ```
 
-**Example 3.** A fill in the blank problem designed to teach conjugation. Similar problems can be developed to teach/test other aspects of language morphology.
+***
 
-
+**Example 4.** This example is simply a vocabulary review problem. Notice the audio image/button. This image is connected to an audio file. There is an URL for both the image file and the audio file.
 
 <img src="http://www.openwords.com/img/screenshots/Slide23.png" alt="Drawing" width="250"/>
 
 ```
 =sr
-*[māo][ ](sound-out::URL)(image-out::URL)
+*[māo][](sound-out::URL)(image-out::URL)
 *[猫]
 *[cat]
 ```
 
-**Example 4.** This example is simply a vocabulary review problem. Notice the audio image/button. This image is connected to an audio file. There is an URL for both the image file and the audio file.
+***
+
+**Example 5.** This is a simply audio review problem. An audio file is attached to the item in the problem line with the raw text "theAudioText" and the audio file is played when the learner taps the text. Audio files can be attached to answer items in this way.
+
+<img src="http://www.openwords.com/img/screenshots/Slide02.png" alt="Drawing" width="250"/>
+
+```
+=ar
+*[theAudioText](sound-out::URL)
+```
+
+***
+
+**Example 6.** This is a simply audio review problem. In this example, no text is displayed. In this case the blank item simply acts as a placeholder rather than as a problem blank. Instead an audio file is "attached" to a blank item serving as a placeholder. An image attachment is also attached to both the audio attachment and placeholder; in a sense they are attached to each other. The audio file is played when the learner taps the image (audio button image). The image file in this case is a default audio button image. Other images could have been referenced with the audio attachment.
+
+<img src="http://www.openwords.com/img/screenshots/Slide03.png" alt="Drawing" width="250"/>
+
+```
+=ar
+*[](sound-out::URL)(image-out::URL)
+```
+
+***
 
 
 # Syntax Glossary
