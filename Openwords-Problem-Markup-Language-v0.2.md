@@ -107,7 +107,7 @@ In this section we provide several examples of the OWML together with a GUI repr
 
 ```
 =sr
-*[māo][](sound-out::URL)(image-out::URL)
+*[māo][ ](sound-out::URL)(image-out::URL)
 *[猫]
 *[cat]
 ```
