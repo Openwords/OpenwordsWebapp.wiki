@@ -56,10 +56,12 @@ For example, suppose we have defined 3 blanks in the problem lines (no matter ho
 Marplot lines always come after the Answer lines, and start with a "%" symbol. Marplot lines, like Answer lines and Problem lines consist mainly of items.
 
 Marplot is not a common English word, so it is worthwhile to provide a definition. A Marplot is a meddlesome person who interferes in the plans of others. In our code individual Marplot line items or marplots essentially function as incorrect answers.
+
 [Wiktionary](https://en.wiktionary.org/wiki/marplot)
+
 [The Free Dictionary](http://www.thefreedictionary.com/marplot)
 
-A problem designer may design a problem without any marplots, with one marplot, or with two or more marplots. The marplots will appear intermingled with correct answers in the user interface as options for problem blanks. See **Example 1.** below. A problem designer will generally find that there is no need for more than one Marplot lines because you can place 0-n marplots items in one Marplot line.
+A problem designer may design a problem without any marplots, with one marplot, or with two or more marplots. The marplots will appear intermingled with correct answers in the user interface as options for problem blanks. See [**Example 1.**](https://github.com/Openwords/OpenwordsWebapp/wiki/Openwords-Problem-Markup-Language-v0.2#examples) below. A problem designer will generally find that there is no need for more than one Marplot lines because you can place 0-n marplots items in one Marplot line.
 
 # Our Implicit Syntax
 # How This Thing Works?
