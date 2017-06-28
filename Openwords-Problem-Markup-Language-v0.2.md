@@ -34,6 +34,8 @@ The second part will not be considered as valid, the correct format should be
 
 You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that **one problem** consists of all information that a learner should see during one instance of study.
 
+The power of multiple problem lines is to let UI developers know those lines need to be displayed separately in a visual sense, such as either in different "paragraphs" or different "lines" or different "chunks". This is the only part that the problem designer can explicitly tell UI developers regarding the visual arrangement.
+
 ### Better Itemization
 You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language writing systems require space between words, you need to carefully design the spaces within your items, otherwise no spaces between words will be displayed in the interface outcome of our implementation. We strongly keep this as one of the core foundations of this format, because the purpose of this format is to accommodate all languages in this planet and in our history if possible, also we want it to be potentially extensible for other purposes as well (such as Natural Language Processing). Although our belief is to manually design spaces between words, but anyone can feel free to make their own implementations (programs/software) to display the words and spaces according to specific languages, as we said before this format is not for monopolizing how people think, but only capturing the minimal essences of human languages. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word betweenness can behave differently.
 
@@ -62,8 +64,8 @@ Marplot is not a common English word, so it is worthwhile to provide a definitio
 
 A problem designer may design a problem without any marplots, with one marplot, or with two or more marplots. The marplots will appear intermingled with correct answers in the user interface as options for problem blanks. See [**Example 1.**](https://github.com/Openwords/OpenwordsWebapp/wiki/Openwords-Problem-Markup-Language-v0.2#examples) below. A problem designer will generally find that there is no need for more than one Marplot lines because you can place 0-n marplots items in one Marplot line.
 
-# Our Implicit Syntax
 # How This Thing Works?
+
 # Item Attachments
 Item attachments can refer to external resources like audio, image, or video files. Item attachments can also modify the behavior of the item to which they attach. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items or blank items with the following general structure.
 
@@ -105,6 +107,7 @@ Item attachments may also modify the behavior of items. For example the "(type-i
 
  [Example 2](https://github.com/Openwords/OpenwordsWebapp/wiki/Openwords-Problem-Markup-Language-v0.2#example-2) in the example section below illustrates a typing problem. Notice that there are multiple correct answers.
 
+# Our Implicit Syntax
 
 # Examples
 In this section we provide several examples of the OWML together with a GUI representation of the problem.
