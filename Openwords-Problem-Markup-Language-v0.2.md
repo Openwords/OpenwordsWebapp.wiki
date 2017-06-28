@@ -10,18 +10,8 @@ A Problem Item is considered as pure UTF-8 (we may support more advanced UTF ver
 ### Blank Item
 However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, specifically a "blank" for filling in an Answer item. This is one core concept of this format enabling complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
-The blank item, "[]", is also used in one additional context, namely as a placeholder for resource attachments (audio, image, video). We will discuss attachments in later sections.
-
-### Structure Example
-```
-=fb //Two forward slashes represent a comment. This first line is the problem type.
-*[A problem line with a blank item][]
-#[An answer line] //Answer lines are optional.
-%[A marplot line][with two items] //Marplot lines are optional.
-```
-
 # Problem Lines
-One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
+One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data, especially when designers intentionally provide implicit data logic. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
 
 The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a problem line. Problem lines then consist of one or more items bracketed by square brackets **[ ]**. If a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
 
@@ -34,6 +24,14 @@ The second part will not be considered as valid, the correct format should be
 `*[Hello, ][how are you?]`
 
 You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that **one problem** consists of all information that a learner should see during one instance of study.
+
+### Structure Example
+```
+=fb //Two forward slashes represent a comment. This first line is the problem type.
+*[A problem line with a blank item][]
+#[An answer line] //Answer lines are optional.
+%[A marplot line][with two items] //Marplot lines are optional.
+```
 
 ### Better Itemization
 You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language writing systems require space between words, you need to carefully design the spaces within your items, otherwise no spaces between words will be displayed in the interface outcome of our implementation. We strongly keep this as one of the core foundations of this format, because the purpose of this format is to accommodate all languages in this planet and in our history if possible, also we want it to be potentially extensible for other purposes as well (such as Natural Language Processing). Although our belief is to manually design spaces between words, but anyone can feel free to make their own implementations (programs/software) to display the words and spaces according to specific languages, as we said before this format is not for monopolizing how people think, but only capturing the minimal essences of human languages. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word betweenness can behave differently.
