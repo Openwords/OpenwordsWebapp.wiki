@@ -4,6 +4,15 @@ OWML is a straight-forward and simple but also extensive markup language for spe
 # Problem Structure
 Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers and Problem Marplots (incorrect answers). The first two parts are compulsory in order to be able to define a problem, the last two parts are optional depending on what kind of problems you want to make. Problem Type is currently just two letters for the purpose of identification, the other parts all consist entirely of "**Items**", the atomic unit of building a problem.
 
+### Structure Example
+```
+=fb //Two forward slashes represent a comment. This first line is the problem type.
+*[A problem line]
+#[An answer line] //Answer lines are optional.
+%[A marplot line][with two items] //Marplot lines are optional.
+```
+Please note that we do not support empty lines between those data lines within a problem.
+
 # Problem Items
 A Problem Item is considered as pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets **[ ]**, everything inside the brackets is treated as **raw text**, what you write is what you see in the problem. For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write a "[a]" you will see an "a", if you write a "[好]" you will see a "好", if you write a "[مرحبا]" you will see a "مرحبا".
 
@@ -11,7 +20,7 @@ A Problem Item is considered as pure UTF-8 (we may support more advanced UTF ver
 However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, specifically a "blank" for filling in an Answer item. This is one core concept of this format enabling complex, versatile and interactive language problems (you'll see some examples to get the idea).
 
 # Problem Lines
-One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data, especially when designers intentionally provide implicit data logic. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
+One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data, especially when designers intentionally provide implicit data logic rather than explicit. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
 
 The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a problem line. Problem lines then consist of one or more items bracketed by square brackets **[ ]**. If a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
 
@@ -24,14 +33,6 @@ The second part will not be considered as valid, the correct format should be
 `*[Hello, ][how are you?]`
 
 You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that **one problem** consists of all information that a learner should see during one instance of study.
-
-### Structure Example
-```
-=fb //Two forward slashes represent a comment. This first line is the problem type.
-*[A problem line with a blank item][]
-#[An answer line] //Answer lines are optional.
-%[A marplot line][with two items] //Marplot lines are optional.
-```
 
 ### Better Itemization
 You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language writing systems require space between words, you need to carefully design the spaces within your items, otherwise no spaces between words will be displayed in the interface outcome of our implementation. We strongly keep this as one of the core foundations of this format, because the purpose of this format is to accommodate all languages in this planet and in our history if possible, also we want it to be potentially extensible for other purposes as well (such as Natural Language Processing). Although our belief is to manually design spaces between words, but anyone can feel free to make their own implementations (programs/software) to display the words and spaces according to specific languages, as we said before this format is not for monopolizing how people think, but only capturing the minimal essences of human languages. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word betweenness can behave differently.
@@ -51,7 +52,7 @@ Answer lines always come after the Problem lines, and starts with a "#" symbol, 
 For example, suppose we have defined 3 blanks in the problem lines (no matter how many lines you have), we then need to define 3 answer lines in order to provide correct answers to all 3 blanks in linear order, so the 1st answer line is for the 1st blank item, the 2nd answer line is for the 2nd blank item, and so on. Please note that if you do not provide correct answer/s to a blank item, the user will never be able finish the problem, because how can you answer a question without saying anything (maybe you can...😓)! And another implicit syntax is that for each answer line you can define any number of items you want, and that means a blank can have multiple correct answers! Which makes sense, right?!
 
 # Marplot Items
-Marplot lines always come after the Answer lines, and start with a "%" symbol. Marplot lines, like Answer lines and Problem lines consist mainly of items.
+Marplot line always comes after the Answer lines, and starts with a "%" symbol. Marplot line, like Answer lines and Problem lines consist mainly of items. However, we currently only support only one marplot line, which means you need to provide all marplot items for all your blanks within this one line. You may write multiple marplot lines but we will still treat it as one line. Why? Because we believe a "problem" should be simple enough for a learner to comprehend as quickly as possible, so in the case of the blanks do not have any relations to each other they better to be divided into multiple smaller problems, in the other case of the blanks do have some relations to each other then one marplot line can fulfill its exact purpose (i.e. mingle all the marplot items together). Our format does want to accommodate complex problems but this does not mean that unnecessary complexity is welcome and could cost learners half an hour to do one problem!
 
 Marplot is not a common English word, so it is worthwhile to provide a definition. A Marplot is a meddlesome person who interferes in the plans of others. In our code individual Marplot line items or marplots essentially function as incorrect answers.
 
