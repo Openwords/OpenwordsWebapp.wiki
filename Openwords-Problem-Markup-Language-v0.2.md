@@ -60,6 +60,7 @@ but in other cases, a problem designer may want some words to be blanks or some 
 
 # Answer Items
 Answer lines always come after the Problem lines, and starts with a "#" symbol, the rest are just items which is similar to a problem line. However, here is a very important and implicit syntax:
+
 > Each Answer Line in his linear order is matched to the Blank items appeared in linear order defined in the Problem lines.
 
 For example, suppose we have defined 3 blanks in the problem lines (no matter how many lines you have), we then need to define 3 answer lines in order to provide correct answers to all 3 blanks in linear order, so the 1st answer line is for the 1st blank item, the 2nd answer line is for the 2nd blank item, and so on. Please note that if you do not provide correct answer/s to a blank item, the user will never be able finish the problem, because how can you answer a question without saying anything (maybe you can...😓)! And another implicit syntax is that for each answer line you can define any number of items you want, and that means a blank can have multiple correct answers! Which makes sense, right?!
@@ -88,7 +89,9 @@ Item attachments can refer to external resources include both static output reso
 
 As item attachments may be the most complex part in our format, ......
 
-### Static output attachment
+### Attachment Structure
+
+### Static Output Attachment
 
 * sound-out
     
