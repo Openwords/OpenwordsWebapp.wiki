@@ -2,7 +2,7 @@
 OWML is a straight-forward and simple but also extensive markup language for specifying language-learning problems that are developed by Openwords. It follows the simplicity of Markdown language and the elegance of Python, everything should be human-readable, human-editable, looking beautiful and requiring minimal syntax keywords/characters.
 
 # Problem Structure
-Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers and Problem Marplots (incorrect answers). The first two parts are compulsory in order to be able to define a problem, the last two parts are optional depending on what kind of problems you want to make. Problem Type is currently just **TWO** letters for the purpose of identification, the other parts all consist entirely of "**Items**", the atomic units for building a problem.
+Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers and Problem Marplots (incorrect answers). The first two parts are compulsory in order to be able to define a problem, the last two parts are optional depending on what kind of problems you want to make. Problem Type is currently just **TWO** letters (starts with a "=" symbol) for the purpose of identification, the other parts all consist entirely of "**Items**", the atomic units for building a problem.
 
 ### Structure Example
 ```
@@ -14,7 +14,9 @@ Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers
 Please note that we do not support empty lines between those data lines within a problem.
 
 # Problem Items
-A Problem Item is considered as pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets **[ ]**, everything inside the brackets is treated as **raw text**, what you write is what you see in the problem. For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write a "[a]" you will see an "a", if you write a "[好]" you will see a "好", if you write a "[مرحبا]" you will see a "مرحبا".
+A Problem Item is considered as pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets **[ ]**, everything inside the brackets is treated as **raw text**, what you write is what you see in the problem.
+
+For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write a "[a]" you will see an "a", if you write a "[好]" you will see a "好", if you write a "[مرحبا]" you will see a "مرحبا".
 
 ### Blank Item
 However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, specifically a "blank" for filling in an Answer item. This is one core concept of this format enabling complex, versatile and interactive language problems (you'll see some examples to get the idea).
@@ -28,7 +30,7 @@ The major body of a problem is the problem lines, each line starts with a "*" sy
 
 `[how are you?]`
 
-The second part will not be considered as valid, the correct format should be
+The second part will not be considered as valid and it will be omitted when parsing, the correct format should be
 
 `*[Hello, ][how are you?]`
 
@@ -39,7 +41,8 @@ Or
 *[how are you?]
 ```
 
-You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that **one problem** consists of all information that a learner should see during one instance of study.
+You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that
+> **one problem** consists of all information that a learner should see during one instance of study.
 
 The power of multiple problem lines is to let UI developers know those lines need to be displayed separately in a visual sense, such as either in different "paragraphs" or different "lines" or different "chunks". This is the only part that the problem designer can explicitly tell UI developers regarding the visual arrangement.
 
