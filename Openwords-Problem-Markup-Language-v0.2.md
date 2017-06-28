@@ -42,6 +42,7 @@ Or
 ```
 
 You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that
+
 > **one problem** consists of all information that a learner should see during one instance of study.
 
 The power of multiple problem lines is to let UI developers know those lines need to be displayed separately in a visual sense, such as either in different "paragraphs" or different "lines" or different "chunks". This is the only part that the problem designer can explicitly tell UI developers regarding the visual arrangement.
@@ -64,7 +65,11 @@ Answer lines always come after the Problem lines, and starts with a "#" symbol, 
 For example, suppose we have defined 3 blanks in the problem lines (no matter how many lines you have), we then need to define 3 answer lines in order to provide correct answers to all 3 blanks in linear order, so the 1st answer line is for the 1st blank item, the 2nd answer line is for the 2nd blank item, and so on. Please note that if you do not provide correct answer/s to a blank item, the user will never be able finish the problem, because how can you answer a question without saying anything (maybe you can...😓)! And another implicit syntax is that for each answer line you can define any number of items you want, and that means a blank can have multiple correct answers! Which makes sense, right?!
 
 # Marplot Items
-Marplot line always comes after the Answer lines, and starts with a "%" symbol. Marplot line, like Answer lines and Problem lines consist mainly of items. However, we currently only support only one marplot line, which means you need to provide all marplot items for all your blanks within this one line. You may write multiple marplot lines but we will still treat it as one line. Why? Because we believe a "problem" should be simple enough for a learner to comprehend as quickly as possible, so in the case of the blanks do not have any relations to each other they better to be divided into multiple smaller problems, in the other case of the blanks do have some relations to each other then one marplot line can fulfill its exact purpose (i.e. mingle all the marplot items together). Our format does want to accommodate complex problems but this does not mean that unnecessary complexity is welcome and could cost learners half an hour to do one problem!
+Marplot line always comes after the Answer lines, and starts with a "%" symbol. Marplot line, like Answer lines and Problem lines consist mainly of items.
+
+> However, we currently only support only one marplot line, which means you need to provide all marplot items for all your blanks within this one line.
+
+You may write multiple marplot lines but we will still treat it as one line. Why? Because we believe a "problem" should be simple enough for a learner to comprehend as quickly as possible, so in the case of the blanks do not have any relations to each other they better to be divided into multiple smaller problems, in the other case of the blanks do have some relations to each other then one marplot line can fulfill its exact purpose (i.e. mingle all the marplot items together). Our format does want to accommodate complex problems but this does not mean that unnecessary complexity is welcome and could cost learners half an hour to do one problem!
 
 Marplot is not a common English word, so it is worthwhile to provide a definition. A Marplot is a meddlesome person who interferes in the plans of others. In our code individual Marplot line items or marplots essentially function as incorrect answers.
 
