@@ -6,7 +6,7 @@ Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers
 
 ### Structure Example
 ```
-=fb Two forward slashes represent a comment. This first line is the problem type.
+=fb This first line is the problem type.
 *[A problem line]
 #[An answer line] Answer lines are optional.
 %[A marplot line][with two items] Marplot lines are optional.
@@ -74,13 +74,26 @@ A problem designer may design a problem without any marplots, with one marplot, 
 # How This Thing Works?
 
 # Item Attachments
-Item attachments can refer to external resources include both static output resources and dynamic input resources, such as audio, image, video, keyboard input, microphone input, canvas drawing input. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items with the following general structure.
+Item attachments can refer to external resources include both static output resources and dynamic input resources, such as audio, image, video, hyperlink, keyboard input, microphone input, canvas drawing input. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items with the following general structure.
 
 `*[item text](attachment)(more attachments)`
 
 As item attachments may be the most complex part in our format, ......
 
-### External resource attachments
+### Static output attachment
+
+* sound-out
+    
+    Specify the attachment is a sound that user can hear.
+
+* image-out
+
+    Specify the attachment is a image that user can see.
+
+* link-out
+    
+    Specify the attachment is a hyperlink that user can click on, which would be handled by the user device operating system or the application runtime environment.
+
 
 Item attachments may refer to external resources like audio, image, or video. An attachment of this kind currently takes two parameters, 1) the external resource type (e.g. audio, image, video), 2) the URL to the external resource. A third parameter is available to be specified in future versions of OWML. Each parameter is separated by double colons with the following general structure. In all examples below "URL" would be replaced with the precise URL to the resource.
 
@@ -204,6 +217,7 @@ This is a simply audio review problem. In this example, no text is displayed. In
 
 ***
 
+# Chitchat
 
 # Syntax Glossary
 `=`
@@ -218,9 +232,7 @@ This is a simply audio review problem. In this example, no text is displayed. In
 
 `()`
 
-`//`
-
-`/* */`
+`link-out`
 
 `sound-in`
 
@@ -231,5 +243,7 @@ This is a simply audio review problem. In this example, no text is displayed. In
 `image-out`
 
 `type-in`
+
+`openwords://sound`
 
 # Future Work
