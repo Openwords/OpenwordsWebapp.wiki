@@ -6,10 +6,10 @@ Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers
 
 ### Structure Example
 ```
-=fb //Two forward slashes represent a comment. This first line is the problem type.
+=fb Two forward slashes represent a comment. This first line is the problem type.
 *[A problem line]
-#[An answer line] //Answer lines are optional.
-%[A marplot line][with two items] //Marplot lines are optional.
+#[An answer line] Answer lines are optional.
+%[A marplot line][with two items] Marplot lines are optional.
 ```
 Please note that we do not support empty lines between those data lines within a problem.
 
