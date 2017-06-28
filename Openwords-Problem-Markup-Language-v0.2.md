@@ -69,9 +69,7 @@ A problem designer may design a problem without any marplots, with one marplot, 
 # Item Attachments
 Item attachments can refer to external resources include both static output resources and dynamic input resources, such as audio, image, video, keyboard input, microphone input, canvas drawing input. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items with the following general structure.
 
-`*[item text](attachment)`
-Or
-`*[](attachment)(attachment)`
+`*[item text](attachment)(more attachments)`
 
 As item attachments may be the most complex part in our format, ......
 
