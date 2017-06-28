@@ -32,12 +32,19 @@ The second part will not be considered as valid, the correct format should be
 
 `*[Hello, ][how are you?]`
 
+Or
+
+```
+*[Hello, ]
+*[how are you?]
+```
+
 You can have any number of problem lines within one problem as you wish, and any number of items within one line as you wish. Human capability is the limit, but please consider that **one problem** consists of all information that a learner should see during one instance of study.
 
 The power of multiple problem lines is to let UI developers know those lines need to be displayed separately in a visual sense, such as either in different "paragraphs" or different "lines" or different "chunks". This is the only part that the problem designer can explicitly tell UI developers regarding the visual arrangement.
 
 ### Better Itemization
-You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language writing systems require space between words, you need to carefully design the spaces within your items, otherwise no spaces between words will be displayed in the interface outcome of our implementation. We strongly keep this as one of the core foundations of this format, because the purpose of this format is to accommodate all languages in this planet and in our history if possible, also we want it to be potentially extensible for other purposes as well (such as Natural Language Processing). Although our belief is to manually design spaces between words, but anyone can feel free to make their own implementations (programs/software) to display the words and spaces according to specific languages, as we said before this format is not for monopolizing how people think, but only capturing the minimal essences of human languages. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word betweenness can behave differently.
+You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language writing systems require spaces between words, you need to carefully design the spaces within your items, otherwise no spaces between words will be displayed in the interface outcome of our implementation. _We rank this property as one of the core foundations of this format, because the purpose of this format is to accommodate all historical and extant languages on this planet if possible_. Additionally, we want the format to be extensible for other purposes as well (such as Natural Language Processing). Although our design belief requires manually placed spaces between words, anyone can feel free to make their own implementations (programs/software) to display the words and spaces according to specific languages, as we said before this format aims not to monopolize how people think, but aims only to capture the minimal essences of human language learning problems. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word 'betweenness' can behave differently.
 
 However, the details of problem items depend on what the problem designer is trying to do. One informational problem line can be very simple, such as:
 
