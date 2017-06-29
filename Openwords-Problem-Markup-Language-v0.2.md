@@ -13,13 +13,16 @@ Each "problem" consists of 4 parts, Problem Type, Problem Lines, Problem Answers
 ```
 Please note that we do not support empty lines between those data lines within a problem.
 
-# Problem Items
-A Problem Item is considered as pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets **[ ]**, everything inside the brackets is treated as **raw text**, what you write is what you see in the problem.
+# Item
+An Item is considered as pure UTF-8 (we may support more advanced UTF versions in the future) displayable text, and it is defined by using a pair of square brackets **[ ]**, everything inside the brackets is treated as **raw text**, what you write is what you see in the problem.
 
 For example, if you write a "[ ]" you'll see a space, if you write a "[😁]" you'll see a smiling face, if you write a "[a]" you will see an "a", if you write a "[好]" you will see a "好", if you write a "[مرحبا]" you will see a "مرحبا".
 
 ### Blank Item
 However, **if you write "[]"**, which is a pair of brackets with nothing in it (literally!), this means something special in our syntax, specifically a "blank" for filling in an Answer item. This is one core concept of this format enabling complex, versatile and interactive language problems (you'll see some examples to get the idea).
+
+### Item Structure
+There is actually no structure for Item, because inside the brackets is all raw text, but when multiple items join together as line there should be nothing between the items.
 
 # Problem Lines
 One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data, especially when designers intentionally provide implicit data logic rather than explicit. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
@@ -58,14 +61,14 @@ but in other cases, a problem designer may want some words to be blanks or some 
 
 `*[Hello][,][ ][how][ ][are][ ][you][?]`
 
-# Answer Items
+# Answer Lines
 Answer lines always come after the Problem lines, and starts with a "#" symbol, the rest are just items which is similar to a problem line. However, here is a very important and implicit syntax:
 
 > Each Answer Line in his linear order is matched to the Blank items appeared in linear order defined in the Problem lines.
 
 For example, suppose we have defined 3 blanks in the problem lines (no matter how many lines you have), we then need to define 3 answer lines in order to provide correct answers to all 3 blanks in linear order, so the 1st answer line is for the 1st blank item, the 2nd answer line is for the 2nd blank item, and so on. Please note that if you do not provide correct answer/s to a blank item, the user will never be able finish the problem, because how can you answer a question without saying anything (maybe you can...😓)! And another implicit syntax is that for each answer line you can define any number of items you want, and that means a blank can have multiple correct answers! Which makes sense, right?!
 
-# Marplot Items
+# Marplot Line
 The Marplot line always comes after the Answer lines, and starts with a "%" symbol. The Marplot line, like Answer lines and Problem lines consist mainly of items.
 
 > However, we currently only support only one Marplot line, which means you need to provide all marplot items for all your blanks within this one line.
@@ -83,7 +86,7 @@ A problem designer may design a problem without any marplots, with one marplot, 
 # How This Thing Works?
 
 # Item Attachments
-Item attachments can refer to external resources including both static output resources and dynamic input resources, such as audio, image, video, hyperlink, keyboard input, microphone input, canvas drawing input. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items with the following general structure.
+Item attachments can refer to external resources including both static output resources and dynamic input resources, such as audio, image, video, hyperlink, keyboard input, microphone input, canvas drawing input. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items with the following general structure. Please note that there should be nothing between the item ending bracket and the attachment starting bracket (the same between multiple attachments).
 
 `*[item text](attachment)(more attachments)`
 
@@ -94,7 +97,7 @@ As item attachments may be the most complex part in our format, ......
 ### Static Output Attachment
 
 * sound-out
-    
+
     Specifies an attachment that is a sound that the user can hear.
 
 * image-out
@@ -102,7 +105,7 @@ As item attachments may be the most complex part in our format, ......
     Specifies an attachment that is an image that the user can see.
 
 * link-out
-    
+
     Specify an attachment that is a hyperlink that the user can click on, which would be handled by the user device operating system or the application runtime environment.
 
 
@@ -165,7 +168,7 @@ Simple sentence construction problem.
 Simple sentence construction problem, requiring learner to type in correct answer. Notice that there are two possible correct answers and there are no marplots (incorrect answers).
 
 <img src="http://www.openwords.com/img/screenshots/Slide22.png" alt="Drawing" width="250"/>
- 
+
 ```
 =ss
 *[I am a cat.]
