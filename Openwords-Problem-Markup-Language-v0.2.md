@@ -66,11 +66,11 @@ Answer lines always come after the Problem lines, and starts with a "#" symbol, 
 For example, suppose we have defined 3 blanks in the problem lines (no matter how many lines you have), we then need to define 3 answer lines in order to provide correct answers to all 3 blanks in linear order, so the 1st answer line is for the 1st blank item, the 2nd answer line is for the 2nd blank item, and so on. Please note that if you do not provide correct answer/s to a blank item, the user will never be able finish the problem, because how can you answer a question without saying anything (maybe you can...😓)! And another implicit syntax is that for each answer line you can define any number of items you want, and that means a blank can have multiple correct answers! Which makes sense, right?!
 
 # Marplot Items
-Marplot line always comes after the Answer lines, and starts with a "%" symbol. Marplot line, like Answer lines and Problem lines consist mainly of items.
+The Marplot line always comes after the Answer lines, and starts with a "%" symbol. The Marplot line, like Answer lines and Problem lines consist mainly of items.
 
-> However, we currently only support only one marplot line, which means you need to provide all marplot items for all your blanks within this one line.
+> However, we currently only support only one Marplot line, which means you need to provide all marplot items for all your blanks within this one line.
 
-You may write multiple marplot lines but we will still treat it as one line. Why? Because we believe a "problem" should be simple enough for a learner to comprehend as quickly as possible, so in the case of the blanks do not have any relations to each other they better to be divided into multiple smaller problems, in the other case of the blanks do have some relations to each other then one marplot line can fulfill its exact purpose (i.e. mingle all the marplot items together). Our format does want to accommodate complex problems but this does not mean that unnecessary complexity is welcome and could cost learners half an hour to do one problem!
+You may write multiple Marplot lines but we will still treat it as one line. Why? Because we believe a "problem" should be simple enough for a learner to comprehend as quickly as possible, so in the case of the blanks do not have any relations to each other they better to be divided into multiple smaller problems, in the other case of the blanks do have some relations to each other then one marplot line can fulfill its exact purpose (i.e. mingle all the marplot items together). Our format does want to accommodate complex problems but this does not mean that unnecessary complexity is welcome and could cost learners half an hour to do one problem!
 
 Marplot is not a common English word, so it is worthwhile to provide a definition. A Marplot is a meddlesome person who interferes in the plans of others. In our code individual Marplot line items or marplots essentially function as incorrect answers.
 
@@ -83,7 +83,7 @@ A problem designer may design a problem without any marplots, with one marplot, 
 # How This Thing Works?
 
 # Item Attachments
-Item attachments can refer to external resources include both static output resources and dynamic input resources, such as audio, image, video, hyperlink, keyboard input, microphone input, canvas drawing input. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items with the following general structure.
+Item attachments can refer to external resources including both static output resources and dynamic input resources, such as audio, image, video, hyperlink, keyboard input, microphone input, canvas drawing input. Item attachments are specified with parentheses **"()"** and are placed as postfixes on items with the following general structure.
 
 `*[item text](attachment)(more attachments)`
 
