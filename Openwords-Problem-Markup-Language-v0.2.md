@@ -95,28 +95,28 @@ As item attachments may be the most complex part in our format, ......
 
 * sound-out
     
-    Specify the attachment is a sound that user can hear.
+    Specifies an attachment that is a sound that the user can hear.
 
 * image-out
 
-    Specify the attachment is a image that user can see.
+    Specifies an attachment that is an image that the user can see.
 
 * link-out
     
-    Specify the attachment is a hyperlink that user can click on, which would be handled by the user device operating system or the application runtime environment.
+    Specify an attachment that is a hyperlink that the user can click on, which would be handled by the user device operating system or the application runtime environment.
 
 
 Item attachments may refer to external resources like audio, image, or video. An attachment of this kind currently takes two parameters, 1) the external resource type (e.g. audio, image, video), 2) the URL to the external resource. A third parameter is available to be specified in future versions of OWML. Each parameter is separated by double colons with the following general structure. In all examples below "URL" would be replaced with the precise URL to the resource.
 
 `*[theAudioText](sound-out::URL)`
 
-An audio attachment can be attached to a raw text problem item as in the example above. In the above example within the webapp interface, a learner tapping the text would hear the attached audio. Additionally, an audio attachment and image attachment can be connected to each other through a blank item serving as a placeholder. In the problem below, in the webapp user interface, a learner tapping the image would hear the audio.
+An audio attachment can be attached to a raw text problem item as in the example above. In the above example within the webapp interface, a learner tapping the text would hear the attached audio. Additionally, an audio attachment and image attachment can be connected to each other through an item with one single blank space **"[ ]"** serving as a placeholder. In the problem below, in the webapp user interface, a learner tapping the image would hear the audio.
 
-`*[](sound-out::URL)(image-out::URL)`
+`*[ ](sound-out::URL)(image-out::URL)`
 
-Or an image may be connected to a placeholder blank item. This syntax would simply display the image.
+Or an image may be connected to a placeholder item-with-space **"[ ]"**. This syntax would simply display the image.
 
-`*[](image-out::URL)`
+`*[ ](image-out::URL)`
 
 ### Item modifying attachments
 
@@ -197,7 +197,7 @@ This example is simply a vocabulary review problem. Notice the audio image/butto
 
 ```
 =sr
-*[māo][](sound-out::URL)(image-out::URL)
+*[māo][ ](sound-out::URL)(image-out::URL)
 *[猫]
 *[cat]
 ```
@@ -223,7 +223,7 @@ This is a simply audio review problem. In this example, no text is displayed. In
 
 ```
 =ar
-*[](sound-out::URL)(image-out::URL)
+*[ ](sound-out::URL)(image-out::URL)
 ```
 
 ***
