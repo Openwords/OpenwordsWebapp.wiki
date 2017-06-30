@@ -25,7 +25,7 @@ However, **if you write "[]"**, which is a pair of brackets with nothing in it (
 There is actually no structure for Item, because inside the brackets is all raw text, but when multiple items join together as a line there should be nothing between the items.
 
 # Problem Lines (*)
-One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers have some flexibility in their representation of the appearance of the language data, especially when designers intentionally provide implicit data logic rather than explicit. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
+One element of our philosophy is that, this format should be only for conserving language problem "data", only the information and logic, but nothing about the user interface. So that any problem designer is free from concerns about the appearances of their problems on any potential devices (including real paper!), and developers/painters have some flexibility in their representation of the appearance of the language data, especially when designers intentionally provide implicit data logic rather than explicit. We do not intend to "monopolize" the way people understand knowledge, especially for this kind of language knowledge, we just present the facts in front of you and you can comprehend it in any way you want that follows your instincts.
 
 The major body of a problem is the problem lines, each line starts with a "*" symbol to indicate this is a problem line. Problem lines then consist of one or more items bracketed by square brackets **[ ]**. If a line is broken (by line breakers not spaces), then part after the breaker will not be considered as a part of this line. For example:
 
@@ -51,7 +51,7 @@ You can have any number of problem lines within one problem as you wish, and any
 The power of multiple problem lines is to let UI developers know those lines need to be displayed separately in a visual sense, such as either in different "paragraphs" or different "lines" or different "chunks". This is the only part that the problem designer can explicitly tell UI developers regarding the visual arrangement.
 
 ### Better Itemization
-You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language writing systems require spaces between words, you need to carefully design the spaces within your items, otherwise no spaces between words will be displayed in the interface outcome of our implementation. _We rank this property as one of the core foundations of this format, because the purpose of this format is to accommodate all historical and extant languages on this planet if possible_. Additionally, we want the format to be extensible for other purposes as well (such as Natural Language Processing). Although our design belief requires manually placed spaces between words, anyone can feel free to make their own implementations (programs/software) to display the words and spaces according to specific languages, as we said before this format aims not to monopolize how people think, but aims only to capture the minimal essences of human language learning problems. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word 'betweenness' can behave differently.
+You may notice that a space is manually written within the first item in the above example, that is because we assume "nothing" between the items, only the data within the brackets will be acknowledged and parsed. So if some language writing systems require spaces between words, you need to carefully design the spaces within your items, otherwise no spaces between words will be displayed in the interface outcome of our implementation. _We rank this property as one of the core foundations of this format, because the purpose of this format is to accommodate all historical and extant languages on this planet if possible_. Additionally, we want the format to be extensible for other purposes as well (such as Natural Language Processing), so each item text should be exactly what it is. Although our design belief requires manually placed spaces between words, anyone can feel free to make their own implementations (programs/software) to display the words and spaces according to specific languages, as we said before this format aims not to monopolize how people think, but aims only to capture the minimal essences of human language learning problems. One recommendation is that one can extend the Problem Type value to specify different language types, and so the display of word 'betweenness' can behave differently.
 
 However, the details of problem items depend on what the problem designer is trying to do. One informational problem line can be very simple, such as:
 
@@ -93,7 +93,21 @@ Item attachments are specified with parentheses **"()"** and are placed as postf
 `*[item text](attachment)(more attachments)`
 
 ### Attachment Structure
-Item attachments may be the most complex part in our format, but they are less important/necessary than the Items. In a layman term, the structure of an attachment is just a set of values lined up in a queue, each value has his own seat and no one else can occupy it even he is not there.
+Item attachments may be the most complex part in our format, but they are less important/necessary than the Items, because anyone should be able to make a problem without any attachment. In a layman term, the structure of an attachment is just a set of values lined up in a queue, each value has his own seat and no one else can occupy it even he is not there. And we have reserved two seats now: the first and the second. The first seat is for the value of **Attachment Type**, the second seat is for the value of **Attachment URI**.
+
+In a more technical term, the structure of an attachment is a set of text separated by double colon "::" in a linear order, if you do not specify a value you can leave it as a blank but still need to keep the colons. For example, if you want to specify the third value for your own use without need of the URI value, you need to write something like this:
+
+`(first-value::::third-value)`
+
+As we said, any developers can make their own parser/implementation to translate/explain the language data within our format, so we are open for the discussion of the future work of Attachment, but right now we just want to leave this open.
+
+### Attachment Type
+
+We currently support sound-out, sound-in, image-out, image-in, link-out, type-in.
+
+### Attachment URI
+
+URI ([Uniform Resource Identifier](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)) ...
 
 ### Static Output Attachment
 
@@ -109,6 +123,7 @@ Item attachments may be the most complex part in our format, but they are less i
 
     Specify an attachment that is a hyperlink that the user can click on, which would be handled by the user device operating system or the application runtime environment.
 
+### Dynamic Input Attachment
 
 Item attachments may refer to external resources like audio, image, or video. An attachment of this kind currently takes two parameters, 1) the external resource type (e.g. audio, image, video), 2) the URL to the external resource. A third parameter is available to be specified in future versions of OWML. Each parameter is separated by double colons with the following general structure. In all examples below "URL" would be replaced with the precise URL to the resource.
 
