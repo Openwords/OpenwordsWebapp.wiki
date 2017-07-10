@@ -267,3 +267,8 @@ This is a simply audio review problem. In this example, no text is displayed. In
 `openwords://sound`
 
 # Future Work
+
+# License
+The Openwords Problem Markup Language (OWML) is licensed under terms of the [Creative Commons Attribution-Share Alike 3.0 unported (CC-BY-SA 3.0) license](https://creativecommons.org/licenses/by-sa/3.0/deed.en).
+
+Copyright (c) 2017 Openwords. Authors, Shenshen Han, Marc Bogonovich.
