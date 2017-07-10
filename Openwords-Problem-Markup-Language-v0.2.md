@@ -141,18 +141,6 @@ URI ([Uniform Resource Identifier](https://en.wikipedia.org/wiki/Uniform_Resourc
 
 ...
 
-```
-=fb
-*[This problem line][][has one blank]
-#[answertext](type-in)
-```
-```
-=fb
-*[Je march][][ pour aller au travail.]
-#[e](type-in)
-```
-
- [Example 2](https://github.com/Openwords/OpenwordsWebapp/wiki/Openwords-Problem-Markup-Language-v0.2#example-2) in the example section below illustrates a typing problem. Notice that there are multiple correct answers.
 
 # Our Implicit Syntax
 
