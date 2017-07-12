@@ -20,3 +20,8 @@ OWML是一个非常直接、简单并且扩展性很强的标记语言，专门�
 
 ### 空项
 但是，如果 **你写了一个“[]”** ，也就是一对中括号里面没有任何东西，这个是我们的一个非常重要的特殊语法，表明了这个单元项是个空项，它的作用是可以让一个答案项填入到这个空项里。这个是我们这个语言中最核心的一个概念，使我们这个语言可以支持非常复杂的、多样的、互动的语言学习问题。（迟些下面会有具体例子）
+
+# 许可
+The Openwords Problem Markup Language (OWML) is licensed under terms of the [Creative Commons Attribution-Share Alike 3.0 unported (CC-BY-SA 3.0) license](https://creativecommons.org/licenses/by-sa/3.0/deed.en).
+
+Copyright (c) 2017 Openwords. Authors, Shenshen Han, Marc Bogonovich.
