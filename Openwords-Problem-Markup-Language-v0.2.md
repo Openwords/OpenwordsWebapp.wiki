@@ -129,7 +129,7 @@ Currently 6 types are reserved: sound-out, sound-in, image-out, image-in, link-o
 
 * sound-in
 
-    This attachment can only be placed on an answer item, it will record one piece of sound from user device's microphone.
+    This attachment can only take affect on an problem item, it will record one piece of sound from user device's microphone. The technology is not there yet to evaluate human language pronunciation, but we believe people are capable of comparing two sounds/speech by themselves.
 
 * image-in
 
@@ -138,6 +138,14 @@ Currently 6 types are reserved: sound-out, sound-in, image-out, image-in, link-o
 * type-in
 
     This attachment on answer items compels a learner to recall and type an answer rather than recognize an answer from an assortment of possible answers. This attachment only makes sense in the context of an answer item. A problem designer would not place a "(type-in)" attachment on a marplot item. Indeed, a problem where all blanks have type-in answers would not require a Marplot line at all.
+
+### Attachment Exclusion
+
+In OWML, any item can have any type and any number of attachments, there is no "wrong" ways to put any attachment behind an item, we believe OWML is not a language to constrain certain formality for representing language problems, but rather to encourage recording and gathering all written information regarding language problems. However, we only make choices at our own learning UI to decide which attachments are better presented at the current stage. Such "choices" are described below, again please note that this is not enforced in OWML, we only enforce attachment exclusion in our own implemented UI.
+
+link-out and type-in are exclusive to all other attachments, which means if an item has either a link-out or a type-in or both, no other attachments will take affect (i.e. all other attachments will be hidden in the UI), and only the first link-out or type-in attachment will take affect.
+
+sound-out ...
 
 ### Attachment URI
 
