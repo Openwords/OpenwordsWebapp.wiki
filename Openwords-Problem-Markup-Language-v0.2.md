@@ -150,6 +150,7 @@ sound-in | | first | both | first | ⬅️ | first
 image-out | | | first| ⬆️ | both| ⬆️ 
 image-in | | | | first | ⬅️ | first
 link-out | | | | | first| ⬆️
+type-in | | | | | | first
 
 ### Attachment URI
 
