@@ -148,8 +148,8 @@ types | sound-out | sound-in | image-out | image-in | link-out | type-in
 sound-out | both | both | both | both | both | both
 sound-in | | first | both | first | ⬅️ | first
 image-out | | | first| ⬆️ | both| ⬆️ 
-image-in | 
-link-out | 
+image-in | | | | first | ⬅️ | first
+link-out | | | | | | first| ⬆️
 type-in | 
 
 ### Attachment URI
