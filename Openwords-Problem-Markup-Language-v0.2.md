@@ -143,9 +143,14 @@ Currently 6 types are reserved: sound-out, sound-in, image-out, image-in, link-o
 
 In OWML, any item can have any type and any number of attachments, there is no "wrong" ways to put any attachment behind an item, we believe OWML is not a language to constrain certain formality for representing language problems, but rather to encourage recording and gathering all written information regarding language problems. However, we only make choices at our own learning UI to decide which attachments are better presented at the current stage. Such "choices" are described below, again please note that this is not enforced in OWML, we only enforce attachment exclusion in our own implemented UI.
 
-link-out and type-in are exclusive to all other attachments, which means if an item has either a link-out or a type-in or both, no other attachments will take affect (i.e. all other attachments will be hidden in the UI), and only the first link-out or type-in attachment will take affect.
-
-sound-out ...
+types | sound-out | sound-in | image-out | image-in | link-out | type-in
+----- | --------- | -------- | --------- | -------- | -------- | -------
+sound-out | both | both | both | image-in | link-out | type-in
+sound-in | both | first | both | first | link-out | first
+image-out | 
+image-in | 
+link-out | 
+type-in | 
 
 ### Attachment URI
 
