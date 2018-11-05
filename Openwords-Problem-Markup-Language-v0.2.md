@@ -145,9 +145,9 @@ In OWML, any item can have any type and any number of attachments, there is no "
 
 types | sound-out | sound-in | image-out | image-in | link-out | type-in
 ----- | --------- | -------- | --------- | -------- | -------- | -------
-sound-out | both | both | both | ⬆️ | ⬆️ | ⬆️
-sound-in | both | first | both | first | ⬆️ | first
-image-out | 
+sound-out | both | both | both | both | both | both
+sound-in | | first | both | first | ⬅️ | first
+image-out | | | first| ⬆️ | both| ⬆️ 
 image-in | 
 link-out | 
 type-in | 
