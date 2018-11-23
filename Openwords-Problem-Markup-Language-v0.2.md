@@ -217,7 +217,7 @@ A fill in the blank problem designed to teach conjugation. Similar problems can 
 ***
 
 ### Example 4
-This example is simply a vocabulary review problem. Notice the audio image/button. This image is connected to an audio file. There is an URL for both the image file and the audio file.
+This example is a simple vocabulary review problem. Notice the audio image/button. This image is connected to an audio file. There is an URL for both the image file and the audio file.
 
 <img src="http://www.openwords.com/img/screenshots/Slide23.png" alt="Drawing" width="250"/>
 
